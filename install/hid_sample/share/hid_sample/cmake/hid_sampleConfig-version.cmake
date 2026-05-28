@@ -1,0 +1,1 @@
+/home/uchiken/humble_workspace/suzuko2_samples/build/hid_sample/ament_cmake_core/hid_sampleConfig-version.cmake

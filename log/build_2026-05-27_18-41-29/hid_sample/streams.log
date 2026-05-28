@@ -1,0 +1,42 @@
+[0.018s] Invoking command in '/home/uchiken/humble_workspace/suzuko2_samples/build/hid_sample': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/uchiken/humble_workspace/suzuko2_samples/build/hid_sample -- -j4 -l4
+[0.122s] [35m[1mConsolidate compiler generated dependencies of target rawhid_receiver_node[0m
+[0.170s] [ 50%] [32mBuilding CXX object CMakeFiles/rawhid_receiver_node.dir/src/latency_test.cpp.o[0m
+[6.457s] [100%] [32m[1mLinking CXX executable rawhid_receiver_node[0m
+[6.646s] /usr/bin/ld: CMakeFiles/rawhid_receiver_node.dir/src/latency_test.cpp.o: in function `RawHidReceiverNode::LatencyCallback(libusb_transfer*)':
+[6.646s] latency_test.cpp:(.text._ZN18RawHidReceiverNode15LatencyCallbackEP15libusb_transfer[_ZN18RawHidReceiverNode15LatencyCallbackEP15libusb_transfer]+0x1e4): undefined reference to `libusb_submit_transfer'
+[6.646s] /usr/bin/ld: latency_test.cpp:(.text._ZN18RawHidReceiverNode15LatencyCallbackEP15libusb_transfer[_ZN18RawHidReceiverNode15LatencyCallbackEP15libusb_transfer]+0x310): undefined reference to `libusb_error_name'
+[6.647s] /usr/bin/ld: CMakeFiles/rawhid_receiver_node.dir/src/latency_test.cpp.o: in function `RawHidReceiverNode::eventLoop()':
+[6.647s] latency_test.cpp:(.text._ZN18RawHidReceiverNode9eventLoopEv[_ZN18RawHidReceiverNode9eventLoopEv]+0x4d0): undefined reference to `libusb_handle_events_timeout_completed'
+[6.647s] /usr/bin/ld: CMakeFiles/rawhid_receiver_node.dir/src/latency_test.cpp.o: in function `RawHidReceiverNode::RawHidReceiverNode()':
+[6.647s] latency_test.cpp:(.text._ZN18RawHidReceiverNodeC2Ev[_ZN18RawHidReceiverNodeC5Ev]+0x154): undefined reference to `libusb_init'
+[6.647s] /usr/bin/ld: latency_test.cpp:(.text._ZN18RawHidReceiverNodeC2Ev[_ZN18RawHidReceiverNodeC5Ev]+0x280): undefined reference to `libusb_error_name'
+[6.647s] /usr/bin/ld: latency_test.cpp:(.text._ZN18RawHidReceiverNodeC2Ev[_ZN18RawHidReceiverNodeC5Ev]+0x2f0): undefined reference to `libusb_open_device_with_vid_pid'
+[6.647s] /usr/bin/ld: latency_test.cpp:(.text._ZN18RawHidReceiverNodeC2Ev[_ZN18RawHidReceiverNodeC5Ev]+0x458): undefined reference to `libusb_exit'
+[6.647s] /usr/bin/ld: latency_test.cpp:(.text._ZN18RawHidReceiverNodeC2Ev[_ZN18RawHidReceiverNodeC5Ev]+0x5d4): undefined reference to `libusb_kernel_driver_active'
+[6.647s] /usr/bin/ld: latency_test.cpp:(.text._ZN18RawHidReceiverNodeC2Ev[_ZN18RawHidReceiverNodeC5Ev]+0x730): undefined reference to `libusb_detach_kernel_driver'
+[6.648s] /usr/bin/ld: latency_test.cpp:(.text._ZN18RawHidReceiverNodeC2Ev[_ZN18RawHidReceiverNodeC5Ev]+0x740): undefined reference to `libusb_claim_interface'
+[6.648s] /usr/bin/ld: latency_test.cpp:(.text._ZN18RawHidReceiverNodeC2Ev[_ZN18RawHidReceiverNodeC5Ev]+0x86c): undefined reference to `libusb_error_name'
+[6.648s] /usr/bin/ld: latency_test.cpp:(.text._ZN18RawHidReceiverNodeC2Ev[_ZN18RawHidReceiverNodeC5Ev]+0x8a0): undefined reference to `libusb_close'
+[6.648s] /usr/bin/ld: latency_test.cpp:(.text._ZN18RawHidReceiverNodeC2Ev[_ZN18RawHidReceiverNodeC5Ev]+0x8ac): undefined reference to `libusb_exit'
+[6.648s] /usr/bin/ld: latency_test.cpp:(.text._ZN18RawHidReceiverNodeC2Ev[_ZN18RawHidReceiverNodeC5Ev]+0x8e8): undefined reference to `libusb_alloc_transfer'
+[6.649s] /usr/bin/ld: latency_test.cpp:(.text._ZN18RawHidReceiverNodeC2Ev[_ZN18RawHidReceiverNodeC5Ev]+0xa4c): undefined reference to `libusb_release_interface'
+[6.649s] /usr/bin/ld: latency_test.cpp:(.text._ZN18RawHidReceiverNodeC2Ev[_ZN18RawHidReceiverNodeC5Ev]+0xa58): undefined reference to `libusb_close'
+[6.649s] /usr/bin/ld: latency_test.cpp:(.text._ZN18RawHidReceiverNodeC2Ev[_ZN18RawHidReceiverNodeC5Ev]+0xa64): undefined reference to `libusb_exit'
+[6.649s] /usr/bin/ld: latency_test.cpp:(.text._ZN18RawHidReceiverNodeC2Ev[_ZN18RawHidReceiverNodeC5Ev]+0xae0): undefined reference to `libusb_submit_transfer'
+[6.649s] /usr/bin/ld: latency_test.cpp:(.text._ZN18RawHidReceiverNodeC2Ev[_ZN18RawHidReceiverNodeC5Ev]+0xc0c): undefined reference to `libusb_error_name'
+[6.649s] /usr/bin/ld: latency_test.cpp:(.text._ZN18RawHidReceiverNodeC2Ev[_ZN18RawHidReceiverNodeC5Ev]+0xc40): undefined reference to `libusb_free_transfer'
+[6.649s] /usr/bin/ld: latency_test.cpp:(.text._ZN18RawHidReceiverNodeC2Ev[_ZN18RawHidReceiverNodeC5Ev]+0xc50): undefined reference to `libusb_release_interface'
+[6.649s] /usr/bin/ld: latency_test.cpp:(.text._ZN18RawHidReceiverNodeC2Ev[_ZN18RawHidReceiverNodeC5Ev]+0xc5c): undefined reference to `libusb_close'
+[6.649s] /usr/bin/ld: latency_test.cpp:(.text._ZN18RawHidReceiverNodeC2Ev[_ZN18RawHidReceiverNodeC5Ev]+0xc68): undefined reference to `libusb_exit'
+[6.650s] /usr/bin/ld: CMakeFiles/rawhid_receiver_node.dir/src/latency_test.cpp.o: in function `RawHidReceiverNode::~RawHidReceiverNode()':
+[6.650s] latency_test.cpp:(.text._ZN18RawHidReceiverNodeD2Ev[_ZN18RawHidReceiverNodeD5Ev]+0x1a0): undefined reference to `libusb_cancel_transfer'
+[6.650s] /usr/bin/ld: latency_test.cpp:(.text._ZN18RawHidReceiverNodeD2Ev[_ZN18RawHidReceiverNodeD5Ev]+0x1e0): undefined reference to `libusb_free_transfer'
+[6.650s] /usr/bin/ld: latency_test.cpp:(.text._ZN18RawHidReceiverNodeD2Ev[_ZN18RawHidReceiverNodeD5Ev]+0x200): undefined reference to `libusb_release_interface'
+[6.650s] /usr/bin/ld: latency_test.cpp:(.text._ZN18RawHidReceiverNodeD2Ev[_ZN18RawHidReceiverNodeD5Ev]+0x210): undefined reference to `libusb_attach_kernel_driver'
+[6.650s] /usr/bin/ld: latency_test.cpp:(.text._ZN18RawHidReceiverNodeD2Ev[_ZN18RawHidReceiverNodeD5Ev]+0x21c): undefined reference to `libusb_close'
+[6.650s] /usr/bin/ld: latency_test.cpp:(.text._ZN18RawHidReceiverNodeD2Ev[_ZN18RawHidReceiverNodeD5Ev]+0x238): undefined reference to `libusb_exit'
+[6.666s] collect2: error: ld returned 1 exit status
+[6.670s] gmake[2]: *** [CMakeFiles/rawhid_receiver_node.dir/build.make:151: rawhid_receiver_node] Error 1
+[6.670s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/rawhid_receiver_node.dir/all] Error 2
+[6.671s] gmake: *** [Makefile:146: all] Error 2
+[6.676s] Invoked command in '/home/uchiken/humble_workspace/suzuko2_samples/build/hid_sample' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/uchiken/humble_workspace/suzuko2_samples/build/hid_sample -- -j4 -l4

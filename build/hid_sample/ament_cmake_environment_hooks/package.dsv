@@ -1,0 +1,4 @@
+source;share/hid_sample/local_setup.bash
+source;share/hid_sample/local_setup.dsv
+source;share/hid_sample/local_setup.sh
+source;share/hid_sample/local_setup.zsh

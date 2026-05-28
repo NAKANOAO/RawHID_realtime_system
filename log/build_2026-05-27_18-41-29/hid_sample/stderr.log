@@ -1,0 +1,37 @@
+/usr/bin/ld: CMakeFiles/rawhid_receiver_node.dir/src/latency_test.cpp.o: in function `RawHidReceiverNode::LatencyCallback(libusb_transfer*)':
+latency_test.cpp:(.text._ZN18RawHidReceiverNode15LatencyCallbackEP15libusb_transfer[_ZN18RawHidReceiverNode15LatencyCallbackEP15libusb_transfer]+0x1e4): undefined reference to `libusb_submit_transfer'
+/usr/bin/ld: latency_test.cpp:(.text._ZN18RawHidReceiverNode15LatencyCallbackEP15libusb_transfer[_ZN18RawHidReceiverNode15LatencyCallbackEP15libusb_transfer]+0x310): undefined reference to `libusb_error_name'
+/usr/bin/ld: CMakeFiles/rawhid_receiver_node.dir/src/latency_test.cpp.o: in function `RawHidReceiverNode::eventLoop()':
+latency_test.cpp:(.text._ZN18RawHidReceiverNode9eventLoopEv[_ZN18RawHidReceiverNode9eventLoopEv]+0x4d0): undefined reference to `libusb_handle_events_timeout_completed'
+/usr/bin/ld: CMakeFiles/rawhid_receiver_node.dir/src/latency_test.cpp.o: in function `RawHidReceiverNode::RawHidReceiverNode()':
+latency_test.cpp:(.text._ZN18RawHidReceiverNodeC2Ev[_ZN18RawHidReceiverNodeC5Ev]+0x154): undefined reference to `libusb_init'
+/usr/bin/ld: latency_test.cpp:(.text._ZN18RawHidReceiverNodeC2Ev[_ZN18RawHidReceiverNodeC5Ev]+0x280): undefined reference to `libusb_error_name'
+/usr/bin/ld: latency_test.cpp:(.text._ZN18RawHidReceiverNodeC2Ev[_ZN18RawHidReceiverNodeC5Ev]+0x2f0): undefined reference to `libusb_open_device_with_vid_pid'
+/usr/bin/ld: latency_test.cpp:(.text._ZN18RawHidReceiverNodeC2Ev[_ZN18RawHidReceiverNodeC5Ev]+0x458): undefined reference to `libusb_exit'
+/usr/bin/ld: latency_test.cpp:(.text._ZN18RawHidReceiverNodeC2Ev[_ZN18RawHidReceiverNodeC5Ev]+0x5d4): undefined reference to `libusb_kernel_driver_active'
+/usr/bin/ld: latency_test.cpp:(.text._ZN18RawHidReceiverNodeC2Ev[_ZN18RawHidReceiverNodeC5Ev]+0x730): undefined reference to `libusb_detach_kernel_driver'
+/usr/bin/ld: latency_test.cpp:(.text._ZN18RawHidReceiverNodeC2Ev[_ZN18RawHidReceiverNodeC5Ev]+0x740): undefined reference to `libusb_claim_interface'
+/usr/bin/ld: latency_test.cpp:(.text._ZN18RawHidReceiverNodeC2Ev[_ZN18RawHidReceiverNodeC5Ev]+0x86c): undefined reference to `libusb_error_name'
+/usr/bin/ld: latency_test.cpp:(.text._ZN18RawHidReceiverNodeC2Ev[_ZN18RawHidReceiverNodeC5Ev]+0x8a0): undefined reference to `libusb_close'
+/usr/bin/ld: latency_test.cpp:(.text._ZN18RawHidReceiverNodeC2Ev[_ZN18RawHidReceiverNodeC5Ev]+0x8ac): undefined reference to `libusb_exit'
+/usr/bin/ld: latency_test.cpp:(.text._ZN18RawHidReceiverNodeC2Ev[_ZN18RawHidReceiverNodeC5Ev]+0x8e8): undefined reference to `libusb_alloc_transfer'
+/usr/bin/ld: latency_test.cpp:(.text._ZN18RawHidReceiverNodeC2Ev[_ZN18RawHidReceiverNodeC5Ev]+0xa4c): undefined reference to `libusb_release_interface'
+/usr/bin/ld: latency_test.cpp:(.text._ZN18RawHidReceiverNodeC2Ev[_ZN18RawHidReceiverNodeC5Ev]+0xa58): undefined reference to `libusb_close'
+/usr/bin/ld: latency_test.cpp:(.text._ZN18RawHidReceiverNodeC2Ev[_ZN18RawHidReceiverNodeC5Ev]+0xa64): undefined reference to `libusb_exit'
+/usr/bin/ld: latency_test.cpp:(.text._ZN18RawHidReceiverNodeC2Ev[_ZN18RawHidReceiverNodeC5Ev]+0xae0): undefined reference to `libusb_submit_transfer'
+/usr/bin/ld: latency_test.cpp:(.text._ZN18RawHidReceiverNodeC2Ev[_ZN18RawHidReceiverNodeC5Ev]+0xc0c): undefined reference to `libusb_error_name'
+/usr/bin/ld: latency_test.cpp:(.text._ZN18RawHidReceiverNodeC2Ev[_ZN18RawHidReceiverNodeC5Ev]+0xc40): undefined reference to `libusb_free_transfer'
+/usr/bin/ld: latency_test.cpp:(.text._ZN18RawHidReceiverNodeC2Ev[_ZN18RawHidReceiverNodeC5Ev]+0xc50): undefined reference to `libusb_release_interface'
+/usr/bin/ld: latency_test.cpp:(.text._ZN18RawHidReceiverNodeC2Ev[_ZN18RawHidReceiverNodeC5Ev]+0xc5c): undefined reference to `libusb_close'
+/usr/bin/ld: latency_test.cpp:(.text._ZN18RawHidReceiverNodeC2Ev[_ZN18RawHidReceiverNodeC5Ev]+0xc68): undefined reference to `libusb_exit'
+/usr/bin/ld: CMakeFiles/rawhid_receiver_node.dir/src/latency_test.cpp.o: in function `RawHidReceiverNode::~RawHidReceiverNode()':
+latency_test.cpp:(.text._ZN18RawHidReceiverNodeD2Ev[_ZN18RawHidReceiverNodeD5Ev]+0x1a0): undefined reference to `libusb_cancel_transfer'
+/usr/bin/ld: latency_test.cpp:(.text._ZN18RawHidReceiverNodeD2Ev[_ZN18RawHidReceiverNodeD5Ev]+0x1e0): undefined reference to `libusb_free_transfer'
+/usr/bin/ld: latency_test.cpp:(.text._ZN18RawHidReceiverNodeD2Ev[_ZN18RawHidReceiverNodeD5Ev]+0x200): undefined reference to `libusb_release_interface'
+/usr/bin/ld: latency_test.cpp:(.text._ZN18RawHidReceiverNodeD2Ev[_ZN18RawHidReceiverNodeD5Ev]+0x210): undefined reference to `libusb_attach_kernel_driver'
+/usr/bin/ld: latency_test.cpp:(.text._ZN18RawHidReceiverNodeD2Ev[_ZN18RawHidReceiverNodeD5Ev]+0x21c): undefined reference to `libusb_close'
+/usr/bin/ld: latency_test.cpp:(.text._ZN18RawHidReceiverNodeD2Ev[_ZN18RawHidReceiverNodeD5Ev]+0x238): undefined reference to `libusb_exit'
+collect2: error: ld returned 1 exit status
+gmake[2]: *** [CMakeFiles/rawhid_receiver_node.dir/build.make:151: rawhid_receiver_node] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/rawhid_receiver_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

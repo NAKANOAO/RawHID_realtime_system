@@ -1,0 +1,12 @@
+[0.052s] Invoking command in '/home/uchiken/humble_workspace/suzuko2_samples/build/hid_sample': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/uchiken/humble_workspace/suzuko2_samples/build/hid_sample -- -j4 -l4
+[0.183s] [35m[1mConsolidate compiler generated dependencies of target rawhid_receiver_node[0m
+[0.219s] [ 50%] [32mBuilding CXX object CMakeFiles/rawhid_receiver_node.dir/src/latency_test.cpp.o[0m
+[5.422s] [01m[K/home/uchiken/humble_workspace/suzuko2_samples/ver0/hid_sample/src/latency_test.cpp:[m[K In member function ‘[01m[Kvoid RawHidReceiverNode::processPacket(const unsigned char*, const time_point&)[m[K’:
+[5.422s] [01m[K/home/uchiken/humble_workspace/suzuko2_samples/ver0/hid_sample/src/latency_test.cpp:209:9:[m[K [01;31m[Kerror: [m[K‘[01m[Ktotal_missed[m[K’ was not declared in this scope; did you mean ‘[01m[Ktotal_missed_[m[K’?
+[5.422s]   209 |         [01;31m[Ktotal_missed[m[K += missed;
+[5.423s]       |         [01;31m[K^~~~~~~~~~~~[m[K
+[5.423s]       |         [32m[Ktotal_missed_[m[K
+[6.486s] gmake[2]: *** [CMakeFiles/rawhid_receiver_node.dir/build.make:76: CMakeFiles/rawhid_receiver_node.dir/src/latency_test.cpp.o] Error 1
+[6.487s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/rawhid_receiver_node.dir/all] Error 2
+[6.487s] gmake: *** [Makefile:146: all] Error 2
+[6.495s] Invoked command in '/home/uchiken/humble_workspace/suzuko2_samples/build/hid_sample' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/uchiken/humble_workspace/suzuko2_samples/build/hid_sample -- -j4 -l4

@@ -1,0 +1,104 @@
+[0.000000] (-) TimerEvent: {}
+[0.000879] (hid_sample) JobQueued: {'identifier': 'hid_sample', 'dependencies': OrderedDict()}
+[0.001180] (hid_sample) JobStarted: {'identifier': 'hid_sample'}
+[0.015726] (hid_sample) JobProgress: {'identifier': 'hid_sample', 'progress': 'cmake'}
+[0.016799] (hid_sample) JobProgress: {'identifier': 'hid_sample', 'progress': 'build'}
+[0.018110] (hid_sample) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/uchiken/humble_workspace/suzuko2_samples/build/hid_sample', '--', '-j4', '-l4'], 'cwd': '/home/uchiken/humble_workspace/suzuko2_samples/build/hid_sample', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'uchiken'), ('XDG_SESSION_TYPE', 'x11'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/local/cuda-12.6/lib64:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.6/lib64:'), ('HOME', '/home/uchiken'), ('CHROME_DESKTOP', 'code.desktop'), ('TERM_PROGRAM_VERSION', '1.109.5'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '2517'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('SYSTEMD_EXEC_PID', '2695'), ('BUNDLED_DEBUGPY_PATH', '/home/uchiken/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-arm64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '5022'), ('IM_CONFIG_PHASE', '1'), ('COLCON_PREFIX_PATH', '/home/uchiken/humble_workspace/suzuko2_samples/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'uchiken'), ('JOURNAL_STREAM', '8:46081'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'uchiken'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/usr/local/cuda-12.6/bin:/opt/ros/humble/bin:/usr/local/cuda-12.6/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/uchiken/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-arm64/bundled/scripts/noConfigScripts'), ('SESSION_MANAGER', 'local/ubuntu:@/tmp/.ICE-unix/2677,unix/ubuntu:/tmp/.ICE-unix/2677'), ('INVOCATION_ID', '79e3802542304e3192abdab9c726e27d'), ('XDG_MENU_PREFIX', 'gnome-'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':1'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/uchiken/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-arm64/.noConfigDebugAdapterEndpoints/endpoint-528c2a3666870415.txt'), ('LANG', 'ja_JP.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('PYTHONSTARTUP', '/home/uchiken/.config/Code/User/workspaceStorage/b244414d4bfbbd8ce2daeaac11446052/ms-python.python/pythonrc.py'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-9eee743403.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/uchiken/humble_workspace/suzuko2_samples/install/hid_sample:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/uchiken/humble_workspace/suzuko2_samples/build/hid_sample'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/uchiken/humble_workspace/suzuko2_samples/install/hid_sample:/opt/ros/humble')]), 'shell': False}
+[0.099377] (-) TimerEvent: {}
+[0.134028] (hid_sample) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target rawhid_receiver_node\x1b[0m\n'}
+[0.174175] (hid_sample) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/rawhid_receiver_node.dir/src/latency_test.cpp.o\x1b[0m\n'}
+[0.199543] (-) TimerEvent: {}
+[0.300176] (-) TimerEvent: {}
+[0.400827] (-) TimerEvent: {}
+[0.501492] (-) TimerEvent: {}
+[0.602138] (-) TimerEvent: {}
+[0.702815] (-) TimerEvent: {}
+[0.803476] (-) TimerEvent: {}
+[0.904151] (-) TimerEvent: {}
+[1.004828] (-) TimerEvent: {}
+[1.105612] (-) TimerEvent: {}
+[1.206286] (-) TimerEvent: {}
+[1.306950] (-) TimerEvent: {}
+[1.407681] (-) TimerEvent: {}
+[1.508363] (-) TimerEvent: {}
+[1.609096] (-) TimerEvent: {}
+[1.709794] (-) TimerEvent: {}
+[1.810487] (-) TimerEvent: {}
+[1.911162] (-) TimerEvent: {}
+[2.011826] (-) TimerEvent: {}
+[2.112505] (-) TimerEvent: {}
+[2.213204] (-) TimerEvent: {}
+[2.313887] (-) TimerEvent: {}
+[2.414769] (-) TimerEvent: {}
+[2.515431] (-) TimerEvent: {}
+[2.616095] (-) TimerEvent: {}
+[2.716777] (-) TimerEvent: {}
+[2.817439] (-) TimerEvent: {}
+[2.918109] (-) TimerEvent: {}
+[3.018762] (-) TimerEvent: {}
+[3.120183] (-) TimerEvent: {}
+[3.220857] (-) TimerEvent: {}
+[3.321550] (-) TimerEvent: {}
+[3.422213] (-) TimerEvent: {}
+[3.522877] (-) TimerEvent: {}
+[3.623539] (-) TimerEvent: {}
+[3.724204] (-) TimerEvent: {}
+[3.824853] (-) TimerEvent: {}
+[3.926148] (-) TimerEvent: {}
+[4.026879] (-) TimerEvent: {}
+[4.127948] (-) TimerEvent: {}
+[4.228711] (-) TimerEvent: {}
+[4.329397] (-) TimerEvent: {}
+[4.430053] (-) TimerEvent: {}
+[4.530707] (-) TimerEvent: {}
+[4.631377] (-) TimerEvent: {}
+[4.732042] (-) TimerEvent: {}
+[4.832713] (-) TimerEvent: {}
+[4.933433] (-) TimerEvent: {}
+[5.034096] (-) TimerEvent: {}
+[5.134763] (-) TimerEvent: {}
+[5.235428] (-) TimerEvent: {}
+[5.336241] (-) TimerEvent: {}
+[5.437410] (-) TimerEvent: {}
+[5.538076] (-) TimerEvent: {}
+[5.638767] (-) TimerEvent: {}
+[5.739429] (-) TimerEvent: {}
+[5.840110] (-) TimerEvent: {}
+[5.940786] (-) TimerEvent: {}
+[6.042237] (-) TimerEvent: {}
+[6.142889] (-) TimerEvent: {}
+[6.243557] (-) TimerEvent: {}
+[6.344218] (-) TimerEvent: {}
+[6.444861] (-) TimerEvent: {}
+[6.488323] (hid_sample) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable rawhid_receiver_node\x1b[0m\n'}
+[6.545065] (-) TimerEvent: {}
+[6.645732] (-) TimerEvent: {}
+[6.746396] (-) TimerEvent: {}
+[6.847076] (-) TimerEvent: {}
+[6.947728] (-) TimerEvent: {}
+[7.000490] (hid_sample) StdoutLine: {'line': b'[100%] Built target rawhid_receiver_node\n'}
+[7.026802] (hid_sample) CommandEnded: {'returncode': 0}
+[7.028342] (hid_sample) JobProgress: {'identifier': 'hid_sample', 'progress': 'install'}
+[7.047186] (hid_sample) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/uchiken/humble_workspace/suzuko2_samples/build/hid_sample'], 'cwd': '/home/uchiken/humble_workspace/suzuko2_samples/build/hid_sample', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'uchiken'), ('XDG_SESSION_TYPE', 'x11'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/local/cuda-12.6/lib64:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.6/lib64:'), ('HOME', '/home/uchiken'), ('CHROME_DESKTOP', 'code.desktop'), ('TERM_PROGRAM_VERSION', '1.109.5'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '2517'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('SYSTEMD_EXEC_PID', '2695'), ('BUNDLED_DEBUGPY_PATH', '/home/uchiken/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-arm64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '5022'), ('IM_CONFIG_PHASE', '1'), ('COLCON_PREFIX_PATH', '/home/uchiken/humble_workspace/suzuko2_samples/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'uchiken'), ('JOURNAL_STREAM', '8:46081'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'uchiken'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/usr/local/cuda-12.6/bin:/opt/ros/humble/bin:/usr/local/cuda-12.6/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/uchiken/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-arm64/bundled/scripts/noConfigScripts'), ('SESSION_MANAGER', 'local/ubuntu:@/tmp/.ICE-unix/2677,unix/ubuntu:/tmp/.ICE-unix/2677'), ('INVOCATION_ID', '79e3802542304e3192abdab9c726e27d'), ('XDG_MENU_PREFIX', 'gnome-'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':1'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/uchiken/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-arm64/.noConfigDebugAdapterEndpoints/endpoint-528c2a3666870415.txt'), ('LANG', 'ja_JP.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('PYTHONSTARTUP', '/home/uchiken/.config/Code/User/workspaceStorage/b244414d4bfbbd8ce2daeaac11446052/ms-python.python/pythonrc.py'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-9eee743403.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/uchiken/humble_workspace/suzuko2_samples/install/hid_sample:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/uchiken/humble_workspace/suzuko2_samples/build/hid_sample'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/uchiken/humble_workspace/suzuko2_samples/install/hid_sample:/opt/ros/humble')]), 'shell': False}
+[7.049942] (-) TimerEvent: {}
+[7.064046] (hid_sample) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[7.065375] (hid_sample) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[7.066048] (hid_sample) StdoutLine: {'line': b'-- Up-to-date symlink: /home/uchiken/humble_workspace/suzuko2_samples/install/hid_sample/lib/hid_sample/rawhid_receiver_node\n'}
+[7.066998] (hid_sample) StdoutLine: {'line': b'-- Up-to-date symlink: /home/uchiken/humble_workspace/suzuko2_samples/install/hid_sample/share/ament_index/resource_index/package_run_dependencies/hid_sample\n'}
+[7.069779] (hid_sample) StdoutLine: {'line': b'-- Up-to-date symlink: /home/uchiken/humble_workspace/suzuko2_samples/install/hid_sample/share/ament_index/resource_index/parent_prefix_path/hid_sample\n'}
+[7.069956] (hid_sample) StdoutLine: {'line': b'-- Up-to-date symlink: /home/uchiken/humble_workspace/suzuko2_samples/install/hid_sample/share/hid_sample/environment/ament_prefix_path.sh\n'}
+[7.070092] (hid_sample) StdoutLine: {'line': b'-- Up-to-date symlink: /home/uchiken/humble_workspace/suzuko2_samples/install/hid_sample/share/hid_sample/environment/ament_prefix_path.dsv\n'}
+[7.070217] (hid_sample) StdoutLine: {'line': b'-- Up-to-date symlink: /home/uchiken/humble_workspace/suzuko2_samples/install/hid_sample/share/hid_sample/environment/path.sh\n'}
+[7.070337] (hid_sample) StdoutLine: {'line': b'-- Up-to-date symlink: /home/uchiken/humble_workspace/suzuko2_samples/install/hid_sample/share/hid_sample/environment/path.dsv\n'}
+[7.070904] (hid_sample) StdoutLine: {'line': b'-- Up-to-date symlink: /home/uchiken/humble_workspace/suzuko2_samples/install/hid_sample/share/hid_sample/local_setup.bash\n'}
+[7.071044] (hid_sample) StdoutLine: {'line': b'-- Up-to-date symlink: /home/uchiken/humble_workspace/suzuko2_samples/install/hid_sample/share/hid_sample/local_setup.sh\n'}
+[7.071169] (hid_sample) StdoutLine: {'line': b'-- Up-to-date symlink: /home/uchiken/humble_workspace/suzuko2_samples/install/hid_sample/share/hid_sample/local_setup.zsh\n'}
+[7.071310] (hid_sample) StdoutLine: {'line': b'-- Up-to-date symlink: /home/uchiken/humble_workspace/suzuko2_samples/install/hid_sample/share/hid_sample/local_setup.dsv\n'}
+[7.071424] (hid_sample) StdoutLine: {'line': b'-- Symlinking: /home/uchiken/humble_workspace/suzuko2_samples/install/hid_sample/share/hid_sample/package.dsv\n'}
+[7.087156] (hid_sample) StdoutLine: {'line': b'-- Up-to-date symlink: /home/uchiken/humble_workspace/suzuko2_samples/install/hid_sample/share/ament_index/resource_index/packages/hid_sample\n'}
+[7.087653] (hid_sample) StdoutLine: {'line': b'-- Up-to-date symlink: /home/uchiken/humble_workspace/suzuko2_samples/install/hid_sample/share/hid_sample/cmake/hid_sampleConfig.cmake\n'}
+[7.087844] (hid_sample) StdoutLine: {'line': b'-- Up-to-date symlink: /home/uchiken/humble_workspace/suzuko2_samples/install/hid_sample/share/hid_sample/cmake/hid_sampleConfig-version.cmake\n'}
+[7.087984] (hid_sample) StdoutLine: {'line': b'-- Up-to-date symlink: /home/uchiken/humble_workspace/suzuko2_samples/install/hid_sample/share/hid_sample/package.xml\n'}
+[7.091360] (hid_sample) CommandEnded: {'returncode': 0}
+[7.143244] (hid_sample) JobEnded: {'identifier': 'hid_sample', 'rc': 0}
+[7.145115] (-) EventReactorShutdown: {}

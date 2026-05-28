@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/uchiken/humble_workspace/suzuko2_samples/build/hid_sample/rawhid_receiver_node" "TARGETS" "rawhid_receiver_node" "DESTINATION" "lib/hid_sample")

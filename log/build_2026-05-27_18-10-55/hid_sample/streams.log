@@ -1,0 +1,26 @@
+[0.027s] Invoking command in '/home/uchiken/humble_workspace/suzuko2_samples/build/hid_sample': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/uchiken/humble_workspace/suzuko2_samples/build/hid_sample -- -j4 -l4
+[0.156s] [35m[1mConsolidate compiler generated dependencies of target rawhid_receiver_node[0m
+[0.192s] [ 50%] [32mBuilding CXX object CMakeFiles/rawhid_receiver_node.dir/src/latency_test.cpp.o[0m
+[6.694s] [100%] [32m[1mLinking CXX executable rawhid_receiver_node[0m
+[6.946s] [100%] Built target rawhid_receiver_node
+[6.973s] Invoked command in '/home/uchiken/humble_workspace/suzuko2_samples/build/hid_sample' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/uchiken/humble_workspace/suzuko2_samples/build/hid_sample -- -j4 -l4
+[6.995s] Invoking command in '/home/uchiken/humble_workspace/suzuko2_samples/build/hid_sample': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/uchiken/humble_workspace/suzuko2_samples/build/hid_sample
+[7.011s] -- Install configuration: ""
+[7.012s] -- Execute custom install script
+[7.013s] -- Up-to-date symlink: /home/uchiken/humble_workspace/suzuko2_samples/install/hid_sample/lib/hid_sample/rawhid_receiver_node
+[7.013s] -- Up-to-date symlink: /home/uchiken/humble_workspace/suzuko2_samples/install/hid_sample/share/ament_index/resource_index/package_run_dependencies/hid_sample
+[7.014s] -- Up-to-date symlink: /home/uchiken/humble_workspace/suzuko2_samples/install/hid_sample/share/ament_index/resource_index/parent_prefix_path/hid_sample
+[7.014s] -- Up-to-date symlink: /home/uchiken/humble_workspace/suzuko2_samples/install/hid_sample/share/hid_sample/environment/ament_prefix_path.sh
+[7.014s] -- Up-to-date symlink: /home/uchiken/humble_workspace/suzuko2_samples/install/hid_sample/share/hid_sample/environment/ament_prefix_path.dsv
+[7.014s] -- Up-to-date symlink: /home/uchiken/humble_workspace/suzuko2_samples/install/hid_sample/share/hid_sample/environment/path.sh
+[7.015s] -- Up-to-date symlink: /home/uchiken/humble_workspace/suzuko2_samples/install/hid_sample/share/hid_sample/environment/path.dsv
+[7.015s] -- Up-to-date symlink: /home/uchiken/humble_workspace/suzuko2_samples/install/hid_sample/share/hid_sample/local_setup.bash
+[7.015s] -- Up-to-date symlink: /home/uchiken/humble_workspace/suzuko2_samples/install/hid_sample/share/hid_sample/local_setup.sh
+[7.015s] -- Up-to-date symlink: /home/uchiken/humble_workspace/suzuko2_samples/install/hid_sample/share/hid_sample/local_setup.zsh
+[7.016s] -- Up-to-date symlink: /home/uchiken/humble_workspace/suzuko2_samples/install/hid_sample/share/hid_sample/local_setup.dsv
+[7.016s] -- Symlinking: /home/uchiken/humble_workspace/suzuko2_samples/install/hid_sample/share/hid_sample/package.dsv
+[7.037s] -- Up-to-date symlink: /home/uchiken/humble_workspace/suzuko2_samples/install/hid_sample/share/ament_index/resource_index/packages/hid_sample
+[7.038s] -- Up-to-date symlink: /home/uchiken/humble_workspace/suzuko2_samples/install/hid_sample/share/hid_sample/cmake/hid_sampleConfig.cmake
+[7.038s] -- Up-to-date symlink: /home/uchiken/humble_workspace/suzuko2_samples/install/hid_sample/share/hid_sample/cmake/hid_sampleConfig-version.cmake
+[7.038s] -- Up-to-date symlink: /home/uchiken/humble_workspace/suzuko2_samples/install/hid_sample/share/hid_sample/package.xml
+[7.042s] Invoked command in '/home/uchiken/humble_workspace/suzuko2_samples/build/hid_sample' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/uchiken/humble_workspace/suzuko2_samples/build/hid_sample
